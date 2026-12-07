@@ -48,7 +48,7 @@ const CATEGORIA_DE = {
 const LINGUAGENS_WEB = ["HTML", "CSS", "JavaScript", "TypeScript", "PHP", "Vue", "C#", "Blade"];
 
 // Repositórios que não aparecem no site (vazios ou de tutorial).
-const OCULTOS = ["FrameWork-Web", "Slipe", "github-slideshow"];
+const OCULTOS = ["TiagoCassol.github.io", "FrameWork-Web", "Slipe", "github-slideshow"];
 
 // Destaques da página inicial e do PDF, em ordem (o primeiro fica maior).
 // Cada nome precisa ter um item em DESTAQUES, logo abaixo.

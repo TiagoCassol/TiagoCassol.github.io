@@ -5,7 +5,7 @@ const USUARIO = "TiagoCassol";
 // E-mail: "mailto:voce@exemplo.com"; WhatsApp: "https://wa.me/55DDDNUMERO".
 const CONTATOS = [
   {nome: "GitHub", texto: "github.com/TiagoCassol", url: "https://github.com/TiagoCassol"},
-  {nome: "LinkedIn", texto: "", url: ""},
+  {nome: "LinkedIn", texto: "linkedin.com/in/tiago-cassol-47174120b", url: "https://www.linkedin.com/in/tiago-cassol-47174120b/"},
   {nome: "E-mail", texto: "cassoltiago7@gmail.com", url: "mailto:cassoltiago7@gmail.com"},
   {nome: "WhatsApp", texto: "", url: ""},
   {nome: "Instagram", texto: "", url: ""}
